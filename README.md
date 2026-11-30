@@ -41,7 +41,7 @@ Just a webcam and your reflexes.
 
 ```
 CV_GunGame/
-├── 🎮 test13.html     # The entire game (1318 lines)
+├── 🎮 index.html      # The entire game (1318 lines)
 ├── 📖 README.md
 └── 🗑️ .gitignore
 ```
@@ -106,7 +106,7 @@ Faqat kamera va reflekslaring.
 
 ```
 CV_GunGame/
-├── 🎮 test13.html     # To'liq o'yin (1318 qator)
+├── 🎮 index.html      # To'liq o'yin (1318 qator)
 ├── 📖 README.md
 └── 🗑️ .gitignore
 ```
